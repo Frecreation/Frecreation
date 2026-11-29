@@ -27,12 +27,16 @@ Bonjour, moi c'est Fred. Frécréation Vision regroupe des projets qui mettent l
 - **[Le Dispatcheux](https://fredvachon.com/dispatcheux)** : la bonne machinerie lourde, disponible demain, près de votre chantier.
 - **[Garde-Manger](https://fredvachon.com/garde-manger)** : vos repas de la semaine, planifiés en un seul bouton.
 
+## Pour mes clients
+
+- **Espace client privé** sur [fredvachon.com](https://fredvachon.com) : chaque client a son coin à lui, protégé par un code envoyé par courriel, pour recevoir les mises à jour de son système (vidéos, documents).
+
 ## Open source
 
 - **[claude-skills-fr](https://github.com/Frecreation/claude-skills-fr)** : des skills Claude en français (grill-me-fr, handoff-fr). Essaie-les et dis-moi ce que tu en penses.
 
 ## Comment je travaille
 
-Claude Code, des agents IA, un serveur maison qui roule 24 h sur 24 et un coffre Obsidian comme deuxième cerveau. La plupart de mes autres dépôts sont privés pour l'instant.
+Claude Code, des agents IA, un serveur maison qui roule 24 h sur 24 et un coffre Obsidian comme deuxième cerveau. Chaque changement passe par une demande de fusion et des tests automatiques avant d'aller en ligne. La plupart de mes autres dépôts sont privés pour l'instant.
 
 📬 Un projet en tête ? [Réservez un diagnostic gratuit](https://fredvachon.com/diagnostic).
